@@ -158,8 +158,8 @@ python main.py
 **Exemplo de uso:**
 
 ```
-Faça sua pergunta: Quais são as experiências profissionais do Gustavo?
-Resposta: Com base no currículo apresentado, Gustavo Gil possui as seguintes experiências profissionais:...
+Faça sua pergunta: Quais são as experiências profissionais do Fulano?
+Resposta: Com base no currículo apresentado, Fulano possui as seguintes experiências profissionais:...
 ```
 
 ## 📝 Exemplos de Perguntas
